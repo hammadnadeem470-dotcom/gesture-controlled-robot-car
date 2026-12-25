@@ -1,0 +1,7 @@
+Debug/
+Release/
+settings/
+*.out
+*.hex
+*.bin
+.env
